@@ -20,5 +20,10 @@
     },
     "bin": [
         "php/bin/ekssl-pull-latest"
-    ]
+    ],
+    "dist": {
+        "type": "zip",
+        "url": "https://github.com/PinFong/ekssl-sdk/releases/download/php-dist-0.1.1/ekssl-sdk-0.1.1.zip",
+        "shasum": "c7377890d0139120290c0cd3c622316676759d17"
+    }
 }
