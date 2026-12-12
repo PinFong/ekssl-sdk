@@ -1,0 +1,24 @@
+{
+    "name": "ekssl/sdk",
+    "description": "PHP client for the EKSSL certificate OpenAPI",
+    "license": "Apache-2.0",
+    "homepage": "https://github.com/PinFong/ekssl-sdk",
+    "support": {
+        "source": "https://github.com/PinFong/ekssl-sdk",
+        "issues": "https://github.com/PinFong/ekssl-sdk/issues"
+    },
+    "type": "library",
+    "require": {
+        "php": ">=7.4",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ekssl\\Sdk\\": "php/src/"
+        }
+    },
+    "bin": [
+        "php/bin/ekssl-pull-latest"
+    ]
+}
